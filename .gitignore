@@ -1,0 +1,85 @@
+# Private/local configuration
+configs/paths.local.env
+configs/datasets/*.env
+!configs/datasets/*.env.example
+.env
+.env.*
+!.env.example
+
+# Credentials
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secrets*
+
+# Python and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.conda/
+
+# Datasets, images, model files and caches
+/data/
+/datasets/
+/images/
+/checkpoints/
+/weights/
+/models/
+/.cache/
+/cache/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+
+# Pipeline-generated artifacts
+/outputs/
+/output/
+/results/*
+!/results/README.md
+/experiments/
+/experiment/
+/archive_metadata/
+/logs/
+/runs/
+/wandb/
+/artifacts/
+/generated_artifacts/
+/SAM/
+/OneFormer/
+/GLIP/
+/GLIP_with_SAM/
+/Saliency/
+/depth_maps/
+/img_feats/
+/crops/
+/masks/
+/shards/
+*.log
+
+# Large archives
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/relation_pair_manifest.schema.json",
+  "title": "Relation pair manifest row",
+  "type": "object",
+  "required": [
+    "pair_id",
+    "dataset",
+    "source_index",
+    "image_id",
+    "correct_caption",
+    "wrong_caption",
+    "subject",
+    "object",
+    "correct_relation",
+    "wrong_relation"
+  ],
+  "properties": {
+    "pair_id": {"type": ["string", "integer"]},
+    "dataset": {"type": "string"},
+    "subset": {"type": "string"},
+    "source_index": {"type": ["string", "integer"]},
+    "image_id": {"type": ["string", "integer"]},
+    "image_path": {"type": "string"},
+    "correct_caption": {"type": "string", "minLength": 1},
+    "wrong_caption": {"type": "string", "minLength": 1},
+    "subject": {"type": "string", "minLength": 1},
+    "object": {"type": "string", "minLength": 1},
+    "correct_relation": {"type": "string", "minLength": 1},
+    "wrong_relation": {"type": "string", "minLength": 1},
+    "filter_rule_version": {"type": "string"},
+    "source_annotation_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  },
+  "additionalProperties": true
+}

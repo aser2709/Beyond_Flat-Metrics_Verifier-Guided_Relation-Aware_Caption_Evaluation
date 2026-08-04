@@ -1,0 +1,6 @@
+ID=sha256:54097ec83a44e0a32b9c36079cca33ce6c2b111649674fb048839f83e51f45ad
+Created=2026-02-07T12:33:59.376088209+01:00
+Architecture=amd64
+OS=linux
+RepoTags=["hifi:base","sam-base-repo:latest"]
+RepoDigests=["hifi@sha256:54097ec83a44e0a32b9c36079cca33ce6c2b111649674fb048839f83e51f45ad","sam-base-repo@sha256:54097ec83a44e0a32b9c36079cca33ce6c2b111649674fb048839f83e51f45ad"]

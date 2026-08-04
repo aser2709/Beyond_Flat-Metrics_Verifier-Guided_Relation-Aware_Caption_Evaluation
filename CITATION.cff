@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this research implementation, please cite the master's thesis."
+title: "Revisiting Scene Graph Evaluation:Beyond Flat Metrics"
+type: software
+authors:
+  - family-names: "Ali"
+    given-names: "Aser Ashraf Mohamed Ali"
+year: 2026
+version: "0.1.0-private-staging"
+license: "LicenseRef-Proprietary"
+repository-code: "https://github.com/OWNER/relation-aware-hifi-score"
+preferred-citation:
+  type: thesis
+  title: "Revisiting Scene Graph Evaluation: Beyond Flat Metrics"
+  authors:
+    - family-names: "Ali"
+      given-names: "Aser Ashraf Mohamed Ali"
+  year: 2026
+  institution:
+    name: "Technische Universität Darmstadt"
