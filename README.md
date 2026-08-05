@@ -1,9 +1,7 @@
-# Relation-Aware HiFi-Score — Private Thesis Evaluation Snapshot
+# Relation-Aware HiFi-Score — 
 
 Complete source snapshot accompanying the master’s thesis **“Revisiting Scene
-Graph Evaluation: Beyond Flat Metrics.”** This repository is private and is
-provided only to the supervisor and examiners for thesis evaluation.
-
+Graph Evaluation: Beyond Flat Metrics.”** 
 It contains the source necessary to inspect and reconstruct the thesis pipeline,
 including the modified HiFi runtime snapshot, the focused modified LAVIS/VG-dense
 files and the relation-aware stages. It intentionally excludes datasets, model
