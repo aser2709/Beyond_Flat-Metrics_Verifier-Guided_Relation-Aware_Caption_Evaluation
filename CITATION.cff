@@ -1,19 +1,19 @@
 cff-version: 1.2.0
-message: "If you use this research implementation, please cite the master's thesis."
-title: "Revisiting Scene Graph Evaluation:Beyond Flat Metrics"
+message: "If you use this repository, please cite the accompanying master's thesis."
+title: "Beyond Flat Metrics: Verifier-Guided Relation-Aware Caption Evaluation"
 type: software
 authors:
-  - family-names: "Ali"
+  - family-names: "Ali Ali"
     given-names: "Aser Ashraf Mohamed Ali"
 year: 2026
-version: "0.1.0-private-staging"
-license: "LicenseRef-Proprietary"
-repository-code: "https://github.com/OWNER/relation-aware-hifi-score"
+version: "1.0.0"
+license: "BSD-3-Clause"
+repository-code: "https://github.com/aser2709/Beyond_Flat-Metrics_Verifier-Guided_Relation-Aware_Caption_Evaluation"
 preferred-citation:
   type: thesis
-  title: "Revisiting Scene Graph Evaluation: Beyond Flat Metrics"
+  title: "Beyond Flat Metrics: Verifier-Guided Relation-Aware Caption Evaluation"
   authors:
-    - family-names: "Ali"
+    - family-names: "Ali Ali"
       given-names: "Aser Ashraf Mohamed Ali"
   year: 2026
   institution:
