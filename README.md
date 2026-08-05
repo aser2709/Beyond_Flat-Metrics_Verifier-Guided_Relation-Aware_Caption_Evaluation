@@ -1,6 +1,6 @@
-# Revisiting Scene Graph Evaluation: Beyond Flat Metrics
+# Beyond Flat Metrics: Verifier-Guided Relation-Aware Caption Evaluation
 
-Complete source snapshot accompanying the master’s thesis **“Revisiting Scene Graph Evaluation: Beyond Flat Metrics.”**
+Complete source snapshot accompanying the master’s thesis **“Beyond Flat Metrics: Verifier-Guided Relation-Aware Caption Evaluation.”**
 
 This public repository contains the source needed to inspect and reconstruct the thesis pipeline, including the modified HiFi runtime, the focused modified LAVIS/VG-dense integration, and the relation-aware stages. The thesis author obtained permission from the relevant HiFi-Score rights holder to include the modified HiFi-Score source in this public thesis repository. LAVIS-derived files remain under the upstream BSD 3-Clause License.
 
