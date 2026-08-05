@@ -36,8 +36,7 @@ REQUIRED_PATHS = [
     ROOT / "src" / "relation_scoring" / "stage08r12f_locked_b020_g010_universal_rawonly.sh",
     ROOT / "src" / "relation_scoring" / "locked_formula_reference.py",
     ROOT / "src" / "evaluation" / "stage08r12h_score_and_evaluate.py",
-    ROOT / "results" / "pascal_sugarcrepe" / "FINAL_LOCKED_RESULTS.json",
-    ROOT / "results" / "scenegraph_raw_b" / "B_LOCKED_RAW_HIFI_RESULTS.json",
+    ROOT / "results" / "README.md",
 ]
 
 FORBIDDEN_SUFFIXES = {
