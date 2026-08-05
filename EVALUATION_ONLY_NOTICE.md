@@ -1,11 +1,9 @@
-# Private thesis-evaluation repository
+# Public thesis-reproduction repository
 
-This repository is provided only to the thesis supervisor and examiners for
-inspection and reproducibility assessment. It contains a frozen source snapshot
-used by the thesis, including modified third-party and HiFi-related source that
-is not intended for public redistribution.
+This file is retained under its historical filename to avoid breaking existing references.
 
-Do not make this repository public, mirror it, or reuse it as an open-source
-release. Datasets, model checkpoints and generated experiment artifacts are not
-included. Access should be removed or the repository deleted after the thesis
-evaluation period.
+The repository is now public and contains the source snapshot used to inspect and reproduce the thesis pipeline. It includes thesis-authored code, modified HiFi-Score source included with permission from the relevant rights holder, and modified LAVIS source retained under the upstream BSD 3-Clause License.
+
+The repository does not redistribute datasets, model checkpoints, generated masks, crops, features, raw model outputs, or result artifacts. Those must be obtained or regenerated separately.
+
+See `LICENSE.md`, `LICENSE_STATUS.md`, and `THIRD_PARTY_NOTICE.md` before redistributing or reusing source from this mixed-origin repository.
