@@ -1,4 +1,4 @@
-# Relation-Aware HiFi-Score — 
+# Relation-Aware HiFi-Score
 
 Complete source snapshot accompanying the master’s thesis **“Revisiting Scene
 Graph Evaluation: Beyond Flat Metrics.”** 
